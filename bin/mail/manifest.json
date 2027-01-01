@@ -1,0 +1,18 @@
+{
+  "munumail": {
+    "version": "1.0.1",
+    "path": "munumail/munumail.exe",
+    "sha256": "20292aeffa2e026ffd2b133e2d5b8468272873792c0731dd0200f8e598111fa1",
+    "license": "MIT",
+    "default": true,
+    "bundled": true
+  },
+  "mailpit": {
+    "version": "1.35.1",
+    "path": "mailpit/mailpit.exe",
+    "sha256": "2b51b1e3b143c70c2b22ea7b8f4c44f269152f107659f9ecbb1b044a07a9173e",
+    "license": "MIT",
+    "default": false,
+    "bundled": true
+  }
+}
